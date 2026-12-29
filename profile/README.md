@@ -24,3 +24,4 @@ Geospatial strategy and feasibility consulting, satellite and aerial data proces
 * **Website:** [neuralq.github.io](https://neuralq.github.io)
 * **LinkedIn:** [NeuralQ on LinkedIn](https://www.linkedin.com/company/neuralqltd)
 * **Email:** [hello@neuralq.ai](mailto:hello@neuralq.ai)
+* **Standards & contributing:** [NeuralQ Handbook](https://github.com/NeuralQ/neuralq-handbook) · [CONTRIBUTING.md](https://github.com/NeuralQ/.github/blob/main/CONTRIBUTING.md)

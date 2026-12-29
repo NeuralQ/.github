@@ -14,7 +14,7 @@ body:
     attributes:
       label: Repository
       description: Which repository is affected?
-      placeholder: neuralq-s2sr-core
+      placeholder: neuralq-s2sr-inference
     validations:
       required: true
   - type: textarea

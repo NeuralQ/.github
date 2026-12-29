@@ -1,6 +1,8 @@
 # Security Policy
 
-NeuralQ takes the security of our artificial intelligence architectures, quantum-inspired algorithms, and client data infrastructure with the utmost seriousness. We are committed to maintaining the highest standards of security and confidentiality.
+NeuralQ takes the security of our satellite-imagery super-resolution models, inference services, and client data infrastructure with the utmost seriousness. We are committed to maintaining the highest standards of security and confidentiality.
+
+The [NeuralQ Handbook](https://github.com/NeuralQ/neuralq-handbook) Security & Data Handling Policy applies in full.
 
 ## Supported Versions
 
