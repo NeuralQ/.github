@@ -6,9 +6,9 @@ NeuralQ is a remote-sensing R&D startup bridging cutting-edge AI research and re
 
 ## What We Build
 
-* **Sentinel-2 Super-Resolution:** Model-derived optical enhancement toward a 1 m grid, consistency-constrained so block averages match the observed 10 m measurements exactly. Demonstrated in agricultural landscapes.
-* **Sentinel-1 Super-Resolution (S1SR):** Cross-band SAR enhancement of 10 m C-band radar toward sub-meter X-band-like detail, built on conditional diffusion models and SAR-rigorous evaluation. In active development.
-* **The Agritech Suite:** One packaged solution on the engines with five capability modules: crop identification, AI field boundary detection, crop type classification, change detection, and sustainability benchmarking.
+- **Sentinel-2 Super-Resolution:** Model-derived optical enhancement toward a 1 m grid, consistency-constrained so block averages match the observed 10 m measurements exactly. Demonstrated in agricultural landscapes.
+- **Sentinel-1 Super-Resolution (S1SR):** Cross-band SAR enhancement of 10 m C-band radar toward sub-meter X-band-like detail, built on conditional diffusion models and SAR-rigorous evaluation. In active development.
+- **The Agritech Suite:** One packaged solution on the engines with five capability modules: crop identification, AI field boundary detection, crop type classification, change detection, and sustainability benchmarking.
 
 ## Services
 
@@ -16,15 +16,15 @@ Geospatial strategy and feasibility consulting, satellite and aerial data proces
 
 ## Principles
 
-* **Evidence before claims:** worked examples are published, maturity states are labeled honestly, and internal benchmarks are shared under engagement.
-* **Provenance on every pixel:** model-derived outputs are labeled as model-derived and never masquerade as measurements.
+- **Evidence before claims:** worked examples are published, maturity states are labeled honestly, and internal benchmarks are shared under engagement.
+- **Provenance on every pixel:** model-derived outputs are labeled as model-derived and never masquerade as measurements.
 
 ## Connect With Us
 
-* **Website:** [neuralq.github.io](https://neuralq.github.io)
-* **LinkedIn:** [NeuralQ on LinkedIn](https://www.linkedin.com/company/neuralqltd)
-* **Email:** [hello@neuralq.ai](mailto:hello@neuralq.ai)
-* **Standards & contributing:** [NeuralQ Handbook](https://github.com/NeuralQ/neuralq-handbook) · [CONTRIBUTING.md](https://github.com/NeuralQ/.github/blob/main/CONTRIBUTING.md)
+- **Website:** [neuralq.github.io](https://neuralq.github.io)
+- **LinkedIn:** [NeuralQ on LinkedIn](https://www.linkedin.com/company/neuralqltd)
+- **Email:** [hello@neuralq.ai](mailto:hello@neuralq.ai)
+- **Standards & contributing:** [NeuralQ Handbook](https://github.com/NeuralQ/neuralq-handbook) · [CONTRIBUTING.md](https://github.com/NeuralQ/.github/blob/main/CONTRIBUTING.md)
 
 ---
 

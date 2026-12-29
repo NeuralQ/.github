@@ -30,7 +30,7 @@ Every pull request description covers **What**, **Why**, **How**, **Testing**,
 and the ticket link, and assigns at least one reviewer.
 
 | Change type | Minimum review |
-|---|---|
+| --- | --- |
 | Documentation, typos | 1 approval |
 | Application code | 1 approval |
 | Auth, IaC, database migrations, ML pipeline | 2 approvals |
